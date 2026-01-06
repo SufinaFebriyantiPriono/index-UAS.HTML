@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Wisata dan Sejarah Lengkap Siak Sri Indrapura</title>
+<link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+<style>
+/* ===== GLOBAL STYLES ===== */
+:root{
+  --primary:#00695c;
+  --accent:#1f8a70;
+  --bg:#f4f6f8;
+  --card:#fff;
+  --muted:#6b6b6b;
+  --maxWidth:1160px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, "Segoe UI", Roboto, Arial; margin:0; background:var(--bg); color:#222; -webkit-font-smoothing:antialiased}
+a{color:var(--primary)}
+.container{max-width:var(--maxWidth); margin:20px auto; padding:0 16px}
+
+/* HEADER */
+.header{
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  color:white; padding:18px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px;
+  position:sticky; top:0; z-index:50;
+}
+.brand{font-weight:700; font-size:1.25rem}
+.nav{display:flex; gap:12px; align-items:center}
+.nav a{color:#fff; text-decoration:none; padding:8px 10px; border-radius:6px; font-weight:600}
+.hamburger{display:none; background:transparent; border:0; color:#fff; font-size:1.25rem}
+
+/* HERO */
+.hero{
+  background-image:url('https://www.batiqa.com/upload/news/l/pekanbaru-siak-sri-indrapura-1_1k6w3.jpg');
+  background-size:cover; background-position:center;
+  padding:64px 16px; color:#fff; text-align:center;
+}
+.hero h1{margin:0 0 8px; font-size:2rem; text-shadow:0 2px 8px rgba(0,0,0,0.35)}
+.hero p{max-width:900px; margin:0 auto; opacity:0.95}
+
+/* CONTROLS */
+.controls{display:flex; gap:12px; align-items:center; margin:18px 0; flex-wrap:wrap}
+.search{display:flex; gap:8px; align-items:center; background:#fff; padding:8px; border-radius:8px; box-shadow:0 2px 6px rgba(16,24,40,0.06)}
+.search input{border:0; outline:0; padding:8px; min-width:220px}
+.select, .btn {padding:8px 12px; border-radius:8px; border:1px solid #e6eef0; background:#fff; cursor:pointer}
+.btn-primary{background:var(--primary); color:#fff; border:0}
+
+/* GRID */
+.grid{display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card); border-radius:10px; overflow:hidden; box-shadow:0 6px 18px rgba(16,24,40,0.06); display:flex; flex-direction:column}
+.card img{width:100%; height:180px; object-fit:cover; display:block}
+.card-body{padding:12px 14px; flex:1; display:flex; flex-direction:column}
+.card h3{margin:0 0 6px; font-size:1.05rem}
+.card p{flex:1; margin:0 0 10px; color:var(--muted)}
+.card .meta{font-size:0.9rem; color:var(--primary); font-weight:600}
+.card .actions{display:flex; gap:8px; margin-top:10px}
+
+/* MODAL / DETAIL */
+.modal{
+  position:fixed; inset:0; display:none; align-items:center; justify-content:center;
+  background:rgba(0,0,0,0.6); padding:20px; z-index:9999;
+}
+.panel{
+  background:#fff; width:100%; max-width:1080px; border-radius:12px; overflow:hidden; max-height:92vh; display:flex; flex-direction:column;
+}
+.panel .top{display:flex; gap:14px; padding:14px; align-items:flex-start}
+.left{flex:1}
+.left img{width:100%; height:360px; object-fit:cover; border-radius:8px}
+.right{width:380px; padding:8px 12px; overflow:auto}
+.right h2{margin:0 0 6px}
+.right .sub{color:var(--muted); margin-bottom:8px}
+.desc{padding:0 14px 14px; line-height:1.6; color:#333; max-height:40vh; overflow:auto}
+.mapWrap{padding:14px}
+.mapWrap iframe{width:100%; height:320px; border:0; border-radius:8px;}
+
+/* GALLERY */
+.gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:8px; padding:12px}
+.gallery img{width:100%; height:90px; object-fit:cover; border-radius:8px; cursor:pointer; display:block}
+
+/* SECTIONS & HISTORY */
+.sectionCard{background:#fff; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(16,24,40,0.04); margin-bottom:16px}
+.sultans{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px}
+.sultanCard{background:#f9fafb; padding:10px; border-radius:8px}
+
+/* FOOTER */
+.footer{padding:18px; text-align:center; color:var(--muted); margin-top:20px}
+
+/* RESPONSIVE */
+@media(max-width:980px){
+  .nav{display:none}
+  .hamburger{display:inline-block}
+  .left img{height:220px}
+  .right{width:100%}
+  .panel .top{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="brand">Wisata dan Sejarah Siak Sri Indrapura</div>
+  <nav class="nav" id="navLinks">
+    <a href="#destinasi">Destinasi</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#sejarah">Sejarah</a>
+    <a href="#sultans">Daftar Sultan</a>
+    <a href="#tentang">Tentang</a>
+  </nav>
+  <button class="hamburger" id="btnHamb">&#9776;</button>
+</header>
+
+<section class="hero" aria-hidden="true">
+  <h1>Siak Sri Indrapura — Sejarah, Budaya & Alam</h1>
+  <p>Destinasi, galeri, peta interaktif, dan sejarah Kesultanan Siak Sri Indrapura.</p>
+</section>
+
+<main class="container">
+
+  <div class="controls">
+    <div class="search" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" style="opacity:.6" aria-hidden><path fill="#000" d="M9.5 3A6.5 6.5 0 1016 9.5 6.5 6.5 0 009.5 3m0 2A4.5 4.5 0 111.5 9.5 4.5 4.5 0 019.5 5zM21 21l-4.35-4.35"/></svg>
+      <input id="q" type="search" placeholder="Cari destinasi atau teks sejarah...">
+      <button class="btn" id="clearBtn" title="Bersihkan">Bersihkan</button>
+    </div>
+
+    <select id="filterType" class="select" title="Filter tipe wisata">
+      <option value="">Semua Tipe</option>
+      <option value="sejarah">Sejarah & Budaya</option>
+      <option value="religi">Religi</option>
+      <option value="alam">Alam & Ekowisata</option>
+      <option value="modern">Landmark Modern</option>
+    </select>
+
+    <button class="btn" id="showAllBtn">Tampilkan Semua</button>
+  </div>
+
+  <!-- DESTINASI -->
+  <section id="destinasi" class="grid" aria-live="polite">
+    <!-- akan diisi oleh JS -->
+  </section>
+
+  <!-- GALERI -->
+  <h2 id="galeri" style="margin-top:28px">Galeri Pilihan Lengkap Siak</h2>
+  <div class="gallery" id="gallery"></div>
+
+  <!-- SEJARAH LENGKAP -->
+  <h2 id="sejarah" style="margin-top:28px">Asal Usul Siak Sri Indrapura</h2>
+  <article class="sectionCard">
+    <h3>Awal Mula</h3>
+    <p style="color:var(--muted)">
+      Wilayah Siak berada di pesisir timur Pulau Sumatra. Asal-usul Siak modern berkaitan erat dengan berdirinya Kesultanan Siak, sebuah kerajaan Melayu pesisir yang tumbuh dari interaksi pelaut, pedagang, dan penguasa lokal pada abad ke-17 hingga abad ke-20.
+    </p>
+    <p>
+      Menurut catatan sejarah lokal dan prasasti, posisi strategis di tepi Sungai Siak menjadikan kawasan ini penting untuk perdagangan lada, emas, dan hasil bumi. Keberadaan pelabuhan alami dan akses sungai yang mudah membuat Siak menjadi pusat kekuasaan yang mampu menjalin hubungan dagang dengan negara tetangga dan pedagang asing.
+    </p>
+
+    <h4>Perkembangan Menjadi Kesultanan</h4>
+    <p>
+      Pada abad ke-18 dan 19, keluarga bangsawan setempat memusatkan kekuasaan, memperkuat struktur istana, dan merumuskan garis keturunan Sultan. Dari masa ke masa, kerajaan ini berkembang, membangun istana, masjid, dan infrastruktur pemerintahan. Istana Asserayah Hasyimiyah merupakan lambang kebesaran tersebut.
+    </p>
+
+    <h4>Peran dalam Sejarah Nasional</h4>
+    <p>
+      Pada masa awal kemerdekaan Indonesia, beberapa pemimpin Siak, termasuk Sultan Syarif Kasim II, dikenal karena dukungan mereka terhadap Republik Indonesia. Beberapa aset kesultanan bahkan disumbangkan demi kepentingan negara.
+    </p>
+
+    <h4>Catatan</h4>
+    <p style="color:var(--muted)">
+      Ringkasan sejarah ini disusun berdasarkan gabungan sumber lokal, literatur sejarah Melayu, dan publikasi pariwisata.
+    </p>
+  </article>
+
+  <!-- DAFTAR SULTAN -->
+  <h2 id="sultans" style="margin-top:28px">Daftar Sultan Siak (Ringkasan 12 Sultan)</h2>
+  <div class="sectionCard sultans" id="sultansList">
+    <!-- diisi JS -->
+  </div>
+
+  <!-- TENTANG -->
+  <section id="tentang" class="sectionCard">
+    <h3>Tentang Halaman Ini</h3>
+    <p style="color:var(--muted)">
+      Halaman ini menyajikan informasi mengenai sejarah Kesultanan Siak Sri Indrapura serta berbagai destinasi wisata yang dapat ditemukan di wilayah ini. Konten disusun untuk memberikan wawasan yang jelas bagi pengunjung, pelajar, maupun peneliti yang ingin mengenal Siak lebih dekat.
+    </p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  © 2025 — Wisata & Sejarah Siak Sri Indrapura — dibuat untuk UAS / Projek
+</footer>
+
+<!-- MODAL DETAIL (besar) -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 14px; border-bottom:1px solid #eef2f4">
+      <div style="display:flex; gap:12px; align-items:center">
+        <strong id="modalTitle">Judul</strong>
+      </div>
+      <div>
+        <button class="btn" id="closeModal">Tutup</button>
+      </div>
+    </div>
+
+    <div class="top">
+      <div class="left">
+        <img id="modalImage" src="" alt="">
+      </div>
+
+      <div class="right">
+        <h2 id="modalName"></h2>
+        <div class="sub" id="modalShort"></div>
+
+        <div style="font-weight:700; margin-top:8px">Sejarah & Asal-usul</div>
+        <div id="modalDesc" class="desc"></div>
+
+        <div style="font-weight:700; margin-top:6px">Peta Lokasi (interaktif)</div>
+        <div class="mapWrap" id="modalMapWrap">
+          <!-- iframe akan disisipkan di sini -->
+        </div>
+
+        <div style="font-weight:700; margin-top:8px">Galeri (klik untuk buka)</div>
+        <div id="modalGallery" style="display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:8px"></div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+/* ===== DATA LENGKAP DESTINASI & GALERI =====
+   Setiap item: id, title, type, shortDesc, description (detailed history), image, gallery[], mapQuery
+   NOTE: untuk galeri aku gabungkan banyak gambar publik; untuk akurasi gambar resmi, ganti dengan file lokalmu.
+*/
+
+const data = [
+  /* ISTANA */
+  {
+    id: "istana",
+    title: "Istana Siak Sri Indrapura (Asserayah Hasyimiyah)",
+    type: "sejarah",
+    shortDesc: "Istana megah Kesultanan Siak, pusat pemerintahan dan museum.",
+    description:
+`Pada masa sebelum kekuatan Eropa Barat mampu menguasai daratan dan perairan Asia Tenggara, belum ada Indonesia. Nusantara yang sekarang kita kenal sebagai Indonesia terdiri dari pulau-pulau dan tanah yang dikuasai oleh berbagai kerajaan dan kekaisaran, kadang-kadang hidup berdampingan dengan damai sementara di lain waktu mereka berada pada kondisi berperang satu sama lain. Nusantara yang luas ini kurang memiliki rasa persatuan sosial dan politik seperti yang dimiliki Indonesia sekarang.
+
+Jauh sebelum Indonesia resmi merdeka para masyarakat kuno nusantara telah mengenal sistem pemerintahan yang berbentuk kerajaan. Kerajaan di Nusantara didirikan oleh para pedagang dari negeri tetanga dan negeri lainya seperti China, India, dan Arab. Indonesia yang saat itu menjadi jalur strategis pelayaran menjadi salah satu faktor para pedagang masuknya aliran Hindu-Budha yang dibawa oleh pedagang dari Cihna yang menjadi cikal bakal berdirinya kerajaan di Indonesia.
+
+Salah satu kerajaan yang pernah berdiri dan berkuasa di Pulau Sumatera adalah Kerajaan Siak Sri Indrapura. Kebesaran kerajaan ini dapat dilihat dari Istana Siak Sri Indrapura yang masih berdiri hingga saat ini. Istana Siak Sri Indrapura berlokasi di Sri Indrapura, Kp. Dalam, Kabupaten Siak, Riau. Istana ini memiliki nama lain yaitu Istana Asserayyah Hasyimiah atau Istana Matahari Timur. Saat ini, Istana Siak Sri Indrapura sudah berstatus sebagai cagar budaya yang ditetapkan pada tanggal 3 Maret 2004.
+
+Kerajaan Siak Sri Indrapura didirikan pada tahun 1723 M oleh Raja Kecik yang bergelar Sultan Abdul Jalil Rahmat Syah putera Raja Johor (Sultan Mahmud Syah) dengan istrinya Encik Pong, dengan pusat kerajaan berada di Buantan. Konon nama Siak berasal dari nama sejenis tumbuh-tumbuhan yaitu siak-siak yang banyak terdapat di situ. Sebelum kerajaan Siak berdiri, daerah Siak berada dibawah kekuasaan Johor. Yang memerintah dan mengawasi daerah ini adalah raja yang ditunjuk dan diangkat oleh Sultan Johor. Namun hampir 100 tahun daerah ini tidak ada yang memerintah. Daerah ini diawasi oleh Syahbandar yang ditunjuk untuk memungut cukai hasil hutan dan hasil laut.
+
+Pada awal tahun 1699 Sultan Kerajaan Johor bergelar Sultan Mahmud Syah II mangkat dibunuh Magat Sri Rama, istrinya yang bernama Encik Pong pada waktu itu sedang hamil dilarikan ke Singapura, terus ke Jambi. Dalam perjalanan itu lahirlah Raja Kecik dan kemudian dibesarkan di Kerajaan Pagaruyung Minangkabau. Sementara itu pucuk pimpinan Kerajaan Johor diduduki oleh Datuk Bendahara tun Habib yang bergelar Sultan Abdul Jalil Riayat Syah.
+
+Setelah Raja Kecik dewasa, pada tahun 1717 Raja Kecik berhasil merebut tahta Johor. Tetapi tahun 1722 Kerajaan Johor tersebut direbut kembali oleh Tengku Sulaiman ipar Raja Kecik yang merupakan putera Sultan Abdul Jalil Riayat Syah. Dalam merebut Kerajaan Johor ini, Tengku Sulaiman dibantu oleh beberapa bangsawan Bugis. Terjadilah perang saudara yang mengakibatkan kerugian yang cukup besar pada kedua belah pihak, maka akhirnya masing-masing pihak mengundurkan diri. Pihak Johor mengundurkan diri ke Pahang, dan Raja Kecik mengundurkan diri ke Bintan dan seterusnya mendirikan negeri baru di pinggir Sungai Buantan (anak Sungai Siak). Demikianlah awal berdirinya kerajaan Siak di Buantan. Namun, pusat Kerajaan Siak tidak menetap di Buantan.
+
+Pusat kerajaan kemudian selalu berpindah-pindah dari kota Buantan pindah ke Mempura, pindah kemudian ke Senapelan Pekanbaru dan kembali lagi ke Mempura. Semasa pemerintahan Sultan Ismail dengan Sultan Assyaidis Syarif Ismail Jalil Jalaluddin (1827-1864) pusat Kerajaan Siak dipindahkan ke kota Siak Sri Indrapura dan akhirnya menetap disana sampai akhirnya masa pemerintahan Sultan Siak terakhir.
+
+Pada masa Sultan ke-11 yaitu Sultan Assayaidis Syarief Hasyim Abdul Jalil Syaifuddin yang memerintah pada tahun 1889-1908, dibangunlah istana yang megah terletak di kota Siak dan istana ini diberi nama Istana Asseraiyah Hasyimiah yang dibangun pada tahun 1889. Pada masa pemerintahan Sultan Syarif Hasyim ini Siak mengalami kemajuan terutama dibidang ekonomi. Dan masa itu pula beliau berkesempatan melawat ke Eropa yaitu Jerman dan Belanda.
+
+Setelah wafat, beliau digantikan oleh putranya yang masih kecil dan sedang bersekolah di Batavia yaitu Tengku Sulung Syarif Kasim dan baru pada tahun 1915 beliau ditabalkan sebagai Sultan Siak ke-12 dengan gelar Assayaidis Syarif Kasim Abdul Jalil Syaifuddin dan terakhir terkenal dengan nama Sultan Syarif Kasim Tsani (Sultan Syarif Kasim II). Bersamaan dengan diproklamirkannyaKemerdekaan Republik Indonesia, beliau pun mengibarkan bendera merah putih di Istana Siak dan tak lama kemudian beliau berangkat ke Jawa menemui Bung Karno dan menyatakan bergabung dengan Republik Indonesia sambil menyerahkan Mahkota Kerajaan serta uang sebesar Sepuluh Ribu Gulden. Dan sejak itu beliau meninggalkan Siak dan bermukim di Jakarta.Baru pada tahun 1960 kembali ke Siak dan mangkat di Rumbai pada tahun 1968.
+
+Beliau tidak meninggalkan keturunan baik dari Permaisuri Pertama Tengku Agung maupun dari Permaisuri Kedua Tengku Maharatu. Pada tahun 1997 Sultan Syarif Kasim II mendapat gelar Kehormatan Kepahlawanan sebagai seorang Pahlawan Nasional Republik Indonesia.Makam Sultan Syarif Kasim II terletak di tengah Kota Siak Sri Indrapura tepatnya di samping Mesjid Sultan yaitu Mesjid Syahabuddin.
+
+Diawal Pemerintahan Republik Indonesia, Kabupaten Siak ini merupakan Wilayah Kewedanan Siak di bawah Kabupaten Bengkalis yang kemudian berubah status menjadi Kecamatan Siak. Barulah pada tahun 1999 berubah menjadi Kabupaten Siak dengan ibukotanya Siak Sri Indrapura berdasarkan UU No. 53 Tahun 1999.
+
+Istana Siak ini terdiri dari dua lantai dan berdenah segi empat silang. Gaya arsitektur bangunannya tampak menggabungkan gaya Melayu, Arab, dan Eropa. Setiap sudut bangunan terdapat pilar bulat dengan ujung puncaknya ada hiasan burung garuda. Pindu dan jendela istana dirancang dengan bentuk kubah serta dihiasi mozaik kaca. Ada 15 ruangan dari dua lantai Istana Siak. Lantai satu terdiri dari enam ruangan. Sementara lantai dua terdiri dari sembilan ruangan. Adapun enam ruangan di lantai satu berfungsi sebagai tempat sidang dan ruangan untuk menerima tamu. Sedangkan sembilan ruangan pada lantai dua berfungsi sebagai tempat peristirahatan Sultan dan tamu-tamu kerajaan. Saat ini Istana Siak Sri Indrapura berfungsi sebagai destinasi wisata sejarah di Provinsi Riau. Istana ini menjadi museum tempat menyimpan benda-benda peninggalan Kerajaan Siak.
+`,
+    image: "istana siak 1.jpg",
+    gallery: [
+    ],
+    mapQuery: "Istana Siak Sri Indrapura"
+  },
+
+  /* MASJID */
+  {
+    id: "masjid",
+    title: "Masjid Raya Syahabuddin",
+    type: "religi",
+    shortDesc: "Masjid istana bersejarah, pusat kegiatan religi kerajaan.",
+    description:
+`Puas melihat Istana Siak, langkah pun dilanjutkan untuk mengunjungi sebuah masjid milik Kesultanan Siak. Masjid itu bernama Masjid Raya Syahabuddin Siak Sri Indrapura. Masjid ini terletak di Jalan Sultan Ismail No. 14 Kelurahan Kampung Dalam, Kecamatan Siak, Kabupaten Siak, Provinsi Riau. Lokasi masjid ini berada sebelah barat daya Istana Siak Sri Indrapura ± 260 m, atau dekat dengan tepi Sungai Siak.
+
+Kota Siak Sri Indrapura merupakan ibu kota Kabupaten Siak yang terletak di Provinsi Riau. Kota ini pada abad ke-18 pernah menjadi pusat pemerintahan Kesultanan Melayu Islam dengan cakupan wilayah yang sangat luas dari Tamiang (Aceh) hingga Sambas (Kalimantan Barat).
+
+Sebagai bekas pusat pemerintahan Kesultanan Melayu Islam, Siak memiliki peninggalan masjid yang dipergunakan oleh sultan dan masyarakat untuk aktivitas sholat dan keagamaan Islam lainnya. Dilihat dari perjalanan sejarahnya, keberadaan masjid kesultanan ini telah ada di Siak bersamaan dengan dipindahkannya pusat kerajaan dari Mempura ke Siak Sri Indrapura pada masa pemerintahan Sultan Siak IX Sultan Assyaidis Syarif Ismail Jalil Jalaluddin (1827-1864) dan akhirnya menetap di sana (baca: Siak Sri Indrapura) sampai akhirnya masa pemerintahan Sultan Siak berakhir.
+
+Awalnya bangunan masjidnya masihlah sederhana. Kemudian dibangun lebih besar dari bentuk semula pada masa pemerintahan Sultan Siak X Sultan Assyaidis Syarif Kasim Abdul Jalil Saifuddin (1864-1889), atau yang dikenal dengan Sultan Syarif Kasim I, tepatnya pada tahun 1303 H atau 1886 M. Hal ini diperkuat dengan pahatan kaligrafi beraksara Arab terbuat dari kayu yang berada di atas pintu masuk masjid sebelah utara dengan bertuliskan “Masjid Syahabuddin 1303 H.
+
+Pada tahun 1926 masjid ini kembali dipugar dan dibangun menjadi megah seperti sekarang ini pada masa pemerintahan Sultan XII Sultan Assyaidis Syarif Kasim Abdul Jalil Saifuddin (1915-1945), atau yang dikenal dengan Sultan Syarif Kasim II.
+
+Penamaan masjid ini berkaitan dengan kegemilangan kepemimpinan leluhurnya yang berawal dari Tengku Sayed Ali (keturunan Arab). Sejak dipimpin Tengku Sayed Ali dengan gelar Sultan Assyaidis Syarif Ali Syaifuddin Baalawi, Kesultanan Siak mulai mapan dan memasuki masa jayanya. Tengku Sayed Ali berhasil menaklukan Tamiang (Aceh), Panai (Labuhan Batu), Deli, Langkat, Bilah, Bedagai, Kota Pinang dan Pagarawan (dekat Batubara, Sumatera Utara). Keberhasilan Sultan Siak VII menguasai pesisir Timur Sumatera, menjadi pertimbangan untuk mengabadikan nama leluhurnya.
+
+Sultan Siak VII atau Tengku Sayed Ali merupakan putra Tengku Embong Badariyah (anak Marhum Pekan) yang menikah dengan Sayed Syarif Usman Syahabuddin (keturunan Syahab), makanya Masjid Istana Siak kemudian diberi nama Masjid Syahabuddin.
+
+Masjid dengan luas bangunan sekitar 399,6 m² ini, memiliki tiga serambi dan tiga pintu utama. Di ruang utama, langit-langit berbentuk segi delapan (hexagonal) dan ditopang delapan tiang yang mengelilingi pusat ruang. Pintu dan jendela bagian atas membentuk lengkung kubah. Lengkung kubah di atas pintu dan jendela pada bagian dalam berhias tulisan dari petikan ayat-ayat Al Quran yang terbuat dari kuningan.
+
+Mihrab masjid terbuat dari kayu dengan ukiran motif nuasa tumbuhan dan bunga. Atap masjid berupa atap sirap yang pada bagian puncaknya berbentuk kuncup teratai. Masjid ini mempunyai mihrab dengan ukuran tinggi 2,4 m, lebar 104 cm, dan panjang 210 cm. Pada sisi kanan dan kiri mihrab yang mempunyai tiga anak tangga ini, terdapat tombak terbuat dari kayu dan berbendera hitam bertuliskan “Lailahaillallah” di sebelah kanan “Muhammad Rasulillah” di sebelah kiri.
+
+Di dalam halaman kompleks masjid sisi timur, terdapat Rumah Tahfids Syahabuddin yang dikelola oleh Yayasan Syahabuddin Siak. Sedangkan di sisi selatan masjid yang didominasi warna kuning ini terdapat taman yang tembus dengan pintu halaman sisi selatan. Dari pintu halaman ini, pengunjung hanya tinggal sudah sampai di tepi Sungai Siak.
+
+Di sebelah barat bangunan masjid, pengunjung bisa menjumpai bangunan yang mirip masjid. Di dalam bangunan ini terdapat makam atau kuburan dari Sultan Syarif Kasim II dan kerabatnya.`,
+    image: "https://melayupedia.com/foto_berita/2022/03/2022-03-12-menelusuri-majid-raya-syahabuddin-siak-yang-dibangun-sebelum-kemerdekaan-ri.jpg",
+    gallery: [
+	],
+    mapQuery: "Masjid Raya Syahabuddin Siak"
+  },
+
+  /* JEMBATAN */
+  {
+    id: "jembatan",
+    title: "Jembatan Tengku Agung Sultanah Latifah",
+    type: "modern",
+    shortDesc: "Jembatan landmark yang melintasi Sungai Siak.",
+    description:
+`Jembatan Tengkuh Agung Sultanah Latifah merupakan salah satu infrastruktur penting dan bersejarah yang berada di kota Siak Sri Indarapura, Kabupaten Siak, Provinsi Riau. Jembatan ini dibangun untuk menghubungkan wilayah pusat kota Siak dengan kawasan Mempura yang dipisahkan oleh Sungai Siak.
+
+Pembangunan jembatan ini dilakukan sebagai bagian dari upaya pemerintahan daerah dalam meningkatkan saran transportasi darat serta mendukung perkembangan wilayah Kabupaten Siak. Keberadaan jembatan ini mempermudah mobilitas masyarakat dan memperlancar aktivitas sosial serta ekonomi antar wilayah.
+
+Nama jembatan diambil dari Tengkuh Agung Sultanah Latifah, permaisuri Sultan Syarif Kasim ll, Sultan terakhir Kesultanan Siak Sri Indrapura. Penamaan tersebut merupakan bentuk penghormatan terhadap tokoh penting dalam sejarah kesultanan Siak.
+
+Secara histori, Jembatan Tengkuh Agunf Sultanah Latifah menjadi simbol penghubung antara nilai sejarah dan budaya Kesultanan Siak dengan perkembangan moderen di daerah tersebut, serta memperkuat identitas Siak sebagai kota yang berkembang tanpa meninggalkan wilayah sejarahnya..`,
+    image: "https://upload.wikimedia.org/wikipedia/commons/0/06/Jembatan_Tengku_Agung_Sultanah_Latifah.jpg",
+    gallery: [
+    ],
+    mapQuery: "Jembatan Tengku Agung Sultanah Latifah Siak"
+  },
+
+  /* MAKAM */
+  {
+    id: "makam",
+    title: "Makam Sultan Syarif Kasim II",
+    type: "sejarah",
+    shortDesc: "Makam Sultan terakhir, tempat ziarah dan sejarah kemerdekaan.",
+    description:
+`Sultan Syarif Kasim II, yang bernama lengkap Sultan Assyaidis Syarif Kasim Abdul Jalil Syaifuddin, adalah Sultan ke-12 dan terakhir dari Kesultanan Siak Sri Indrapura. Lahir pada 1 Desember 1893 di Siak Sri Indrapura, beliau dikenal sebagai pemimpin yang visioner dan memiliki peran penting dalam mendukung kemerdekaan Indonesia. Setelah proklamasi kemerdekaan pada 17 Agustus 1945, Sultan Syarif Kasim II dengan tegas menyatakan bahwa Kesultanan Siak bergabung dengan Republik Indonesia dan menyerahkan harta kekayaannya sebesar 13 juta gulden untuk perjuangan bangsa.
+
+Sultan Syarif Kasim II wafat pada 23 April 1968 di Rumbai, Pekanbaru, Riau. Jenazahnya dimakamkan di kompleks makam yang terletak di samping Masjid Raya Syahabuddin, Siak Sri Indrapura. Secara administratif, kompleks makam ini berada di Desa Kampung Dalam, Kecamatan Siak, Kabupaten Siak . Lokasinya yang strategis di tepi Sungai Siak memudahkan akses bagi para peziarah dan wisatawan yang ingin mengenang jasa sang sultan.
+
+Kompleks makam Sultan Syarif Kasim II memiliki arsitektur yang khas dan sarat akan nilai sejarah. Bangunan utama makam berbentuk persegi panjang dengan ukuran 10,2 x 6,25 meter dan dilengkapi dengan kubah di bagian atapnya. Pintu masuk terletak di sisi utara, sementara dinding-dindingnya dihiasi jendela dengan lengkungan bulat di bagian atas. Di dalamnya, terdapat makam Sultan Syarif Kasim II yang ditutupi kain kuning, berdampingan dengan makam permaisurinya. Nisan makam terbuat dari kayu berukir motif suluran, berbentuk silinder dengan delapan sisi, diameter 26 cm, dan tinggi 95 cm .
+
+ Selain makam Sultan dan permaisurinya, di sekitar kompleks ini juga terdapat makam-makam lain yang merupakan kerabat dan keluarga dekat beliau. Hal ini menjadikan kompleks makam sebagai tempat yang sarat akan nilai sejarah dan budaya, mencerminkan kejayaan Kesultanan Siak di masa lampau. Kompleks makam ini juga menjadi saksi bisu perjalanan sejarah Kesultanan Siak Sri Indrapura, dari masa kejayaannya hingga kontribusinya dalam mendukung kemerdekaan Indonesia.
+ 
+ Bagi para pengunjung yang ingin berziarah, disarankan untuk melepaskan alas kaki sebelum memasuki area makam guna menjaga kebersihan dan kesucian tempat tersebut. Setelah berziarah, pengunjung dapat melanjutkan perjalanan ke Istana Siak yang berjarak sekitar 100 hingga 200 meter dari kompleks makam, serta mengunjungi Masjid Raya Syahabuddin yang berada di sebelahnya. Kombinasi kunjungan ini menawarkan pengalaman mendalam tentang sejarah dan warisan budaya Kesultanan Siak Sri Indrapura.
+ 
+ Selain sebagai tempat peristirahatan terakhir Sultan Syarif Kasim II, kompleks makam ini juga menjadi simbol penghormatan atas jasa-jasanya dalam memperjuangkan kemerdekaan Indonesia. Pada tahun 1998, pemerintah Indonesia menganugerahkan gelar Pahlawan Nasional kepada Sultan Syarif Kasim II sebagai pengakuan atas kontribusinya yang luar biasa bagi bangsa dan negara . Penghargaan ini semakin menegaskan peran penting beliau dalam sejarah perjuangan Indonesia.
+ 
+ Untuk menjaga dan melestarikan warisan sejarah ini, pemerintah daerah bersama masyarakat setempat secara rutin melakukan perawatan dan pemeliharaan kompleks makam. Berbagai kegiatan budaya dan religi juga sering diselenggarakan di area ini, seperti peringatan hari kelahiran dan wafatnya Sultan Syarif Kasim II, yang dihadiri oleh berbagai kalangan, baik dari dalam maupun luar negeri. Kegiatan-kegiatan ini tidak hanya bertujuan untuk mengenang jasa sang sultan, tetapi juga untuk memperkuat rasa kebanggaan dan kecintaan masyarakat terhadap warisan budaya dan sejarah mereka.
+ 
+ Selain itu, upaya promosi dan pengembangan pariwisata juga terus dilakukan untuk menarik lebih banyak wisatawan berkunjung ke kompleks makam dan situs-situs bersejarah lainnya di Siak Sri Indrapura. Dengan meningkatnya kunjungan wisatawan, diharapkan perekonomian lokal dapat tumbuh dan kesejahteraan masyarakat sekitar semakin meningkat. Pemerintah daerah juga bekerja sama dengan berbagai pihak untuk menyediakan fasilitas dan infrastruktur yang memadai bagi para pengunjung, seperti area parkir, pusat informasi, dan fasilitas pendukung lainnya.
+ 
+ Sebagai bagian dari upaya edukasi, berbagai informasi mengenai sejarah Kesultanan Siak dan peran Sultan Syarif Kasim II dalam perjuangan kemerdekaan Indonesia disajikan melalui papan informasi dan pemandu wisata yang tersedia di lokasi. Hal ini bertujuan agar generasi muda dan masyarakat umum dapat memahami dan menghargai nilai-nilai sejarah yang terkandung di dalamnya. Dengan demikian, kompleks makam Sultan Syarif Kasim II tidak hanya berfungsi sebagai tempat ziarah, tetapi juga sebagai sumber pembelajaran dan inspirasi bagi semua pihak.
+ 
+ Dalam konteks yang lebih luas, keberadaan kompleks makam Sultan Syarif Kasim II mencerminkan pentingnya pelestarian situs-situs bersejarah sebagai bagian dari identitas dan jati diri bangsa. Melalui pelestarian dan pemanfaatan yang tepat, situs-situs ini dapat menjadi sarana untuk memperkuat rasa kebangsaan, memupuk rasa cinta tanah air, dan menghormati jasa para pahlawan yang telah berjuang demi kemerdekaan dan kesejahteraan bangsa Indonesia.`,
+    image: "Makam Sultan Syarif Kasim ll.jpg",
+    gallery: [
+    ],
+    mapQuery: "Makam Sultan Syarif Kasim II Siak"
+  },
+
+  /* TANGSI / BENTENG */
+  {
+    id: "tangsi",
+    title: "Tangsi Belanda (Benteng Hulu & Hilir)",
+    type: "sejarah",
+    shortDesc: "Sisa-sisa bangunan pertahanan kolonial Belanda di pesisir Siak.",
+    description:
+`Tangsi Belanda yang berada di tepian Sungai Siak, Kampung Benteng Hulu, Kecamatan Mempura, Kabupaten Siak, Provinsi Riau, merupakan bangunan sejak zaman Kolonial Belanda. Bangunan itu termasuk bangunan yang terabaikan selama berpuluh-puluh tahun.
+
+Sebelum 2018, bangunan itu hanyalah bangunan tua yang menyeramkan. Warna putih gedung itu memudar dan beberapa sisi ada yang menghitam ditambah dengan lumut-lumut hijau yang bergantungan.
+
+Padahal, bangunan itu bukti sejarah Kolonial Belanda yang bisa dijadikan objek studi sejarah, studi teknik arsitektur dan destinasi wisata. Dari sisi sejarah, Tangsi Belanda berfungsi sebagai zona perlindungan dan pertahanan bagi tentara Belanda pada zaman kolonial.
+
+Dalam kompleks dengan luas sekitar 2.710 meter persegi itu terdapat 6 unit bangunan yang membentuk formasi melingkar, sehingga terdapat halaman di bagian dalam dengan beragam fungsi. Seperti sebagai penjara, asrama, kantor, gudang senjata dan gudang logistik.
+
+Bangunan Tangsi Belanda ini diperkirakan dibangun pada abad ke-19 pada masa berlangsungnya Kesultanan Siak. Terutama setelah ditandatanganinya Traktat Siak pada masa Sultan Siak ke-9, Sultan Asy-Syaidis Syarif Ismail Abdul Jalil Jalaluddin yang memerintah pada 1827-1864.
+
+Bangunan I berada di sebelah timur. Bangunan itu terdiri dari 2 lantai, panjang 18 meter dan lebar 9,6 meter. Lantai bawah terdiri dari bangunan sayap utara yang berfungsi sebagai ruang jaga, kantor dan ruang tahanan. Pada bangunan sayap selatan terdapat empat ruangan yang dahulu pernah dipergunakan sebagai kamar mayat dan rumah sakit.
+
+Sementara dua unit bangunan yang berada di belakang (bangunan II dan III), merupakan bangunan dua lantai yang sama bentuknya dan berukuran 155 x 11 meter. Lantai bawah pernah difungsikan sebagai kantor dan lantai atas diperuntukkan sebagai asrama dan tempat tinggal para tentara kolonial.
+
+Di sebelah ujung selatan halaman dalam terdapat sisa-sisa bangunan (bangunan IV). Di sebelah utara bangunan utama terdapat bangunan bekas gudang senjata (bangunan V) berukuran 6,7 x 6 meter. Pada ujung barat halaman, juga terdapat sisa bangunan WC dan kamar mandi berukuran 6 meter persegi yang terdiri dari tiga ruangan.
+
+Kepala Dinas Pekerjaan Umum Tata Ruang dan Permukiman Siak Irving Kahar Arifin mengatakan hal yang sangat unik dan khas dari Tangsi Belanda adalah struktur fondasi yang berbentuk setengah lingkaran dengan peletakan tiga sendi. Teknologi arsitektural pada pondasi tangsi ternyata sangat mendekati bangunan kolonial di negara asalnya di Eropa.
+
+"Asumsi kami struktur fondasi seperti ini diaplikasikan pada kondisi air tanah yang tinggi dan pada struktur tanah gambut," kata Irving.
+
+Bentuk fondasi tersebut sempat diasumsikan masyarakat sebagai terowongan rahasia. Hal tersebut menjadi salah satu keistimewaan situs cagar budaya yang satu ini. Secara bentuk menunjukkan bangunan itu sangat fungsional dan identik dengan bangunan yang ada di Eropa.
+
+Keunikan lainnya terdapat pada tata letak bangunan yang menghadap ke sungai dan menerapkan konsep water front city. Besar kemungkinan Kolonial Belanda pada waktu itu mengintai kapal yang masuk dari muara Sungai Siak.
+
+Dimulainya Pemugaran
+Tangsi Belanda merupakan situs cagar budaya Kabupaten Siak berdasarkan SK Bupati Siak Nomor 436.a/HK/KPTS/2017. Karena itu perlu dilakukan upaya pelestarian dengan cara melindungi, mengembangkan dan memanfaatkannya. Pelestarian dimaksud juga berpedoman pada Undang-Undang Nomor 11 Tahun 2010 tentang Cagar Budaya.
+
+Menyadari hal tersebutlah, Dinas PU Tarukim Siak mengusulkan melakukan pemugaran terhadap bangunan itu pada 2018 dan 2019 lalu.
+
+Sebelum itu, Kementerian Pekerjaan Umum dan Perumahan Rakyat bersama Tim Arkeolog dan Tim Ahli Cagar Budaya (TACB) membuat kajian akademiknya terlebih dahulu dengan menggunakan metode teknologi mutakhir untuk mengetahui struktur asli bangunan.
+
+Pada 2018, Kementerian PUPR menyetujui melaksanakan revitalisasi pada bangunan itu senilai Rp5,2 miliar. Revitalisasi itu dilakukan pada Gedung I dan Gedung VI, yang berada paling depan dan belakang kompleks tangsi.
+
+Gedung VI yang paling belakang tersebut berfungsi sebagai tempat makan para tentara Belanda. Sebenarnya bangunan itu ada dua dan hanya tersisa tapak fondasinya saja. Akhirnya, satu dibangun kembali dan lainnya dikemas Dinas PU Tarukim Siak sebagai objek tapak situs.
+
+Tujuannya untuk menceritakan bahwa dahulu pernah ada bangunan yang identik dengan bangunan di sebelahnya. Bangunan itu dimodifikasi dengan pencahayaan agar terlihat estetik.
+
+Begitu pemugaran selesai, warga Kampung Benteng Hulu terpesona melihatnya. Bangunan yang sebelumnya memberikan kesan menyeramkan kini berubah drastis menjadi bangunan yang layak dikunjungi.
+
+Kepala Dinas PU Tarukim Siak Irving Kahar Arifin menyebutnya dengan istilah Tangsi Belanda Reborn. Istilah itu tepat sekali untuk menggambarkan bangunan itu selama ini terbiarkan sehingga suasananya mati, dan saat ini seakan-akan hidup kembali.
+
+"Jadi generasi muda kita dapat merasakan kembali betapa masyhur bangunan itu. Pada zaman dahulu saja Belanda sudah membangun bangunan semegah yang terlihat sekarang," kata Irving.
+
+Akhir-akhir ini banyak wisatawan berdatangan ke sana. Apalagi menjelang Maghrib, matahari yang memancarkan sinarnya di permukaan Sungai Siak membentuk pemandangan yang sangat eksotik pada senja hari.
+
+Fenomena Maghrib itu memberikan kesan tersendiri bagi para pemburu senja. Pancaran cahaya matahari senja seakan-akan mengantarkan pengunjung mengikuti jejak kolonial yang ada di bibir Sungai Siak ini.
+
+Setiap senja tiba, matahari jatuh tepat di sebelah water front city Tepian Bandar Sungai Jantan (TBSJ) dan Jembatan Tengku Agung Sultanah Latifah (TASL) Siak. Onggokan bangunan Belanda ini seakan menjadi altar saat menikmati fenomena senja di Siak.
+
+Tokoh masyarakat Benteng Hulu Iskandar mengaku banyak manfaat dipugarnya bangunan Tangsi Belanda tersebut. Misalnya mengundang orang untuk datang yang memberikan dampak ekonomi bagi warga sekitar.
+
+Kemudian munculnya rasa ingin tahu tentang sejarah kenapa ada bangunan Belanda di Kampung Benteng Hulu tersebut. Setidaknya pengetahuan tentang sejarah itu bisa diwariskan kepada generasi muda Benteng hulu secara khusus, dan Kecamatan Mempura bahkan Siak secara umum.
+
+“Tentu juga ini menjadi situs cagar budaya yang mesti dijaga dan dimanfaatkan untuk penambahan destinasi wisata di Siak. Untuk bangunan kolonial saat ini di Riau, mungkin Tangsi Belanda kita ini yang paling baik dan menarik dan lestari,".`,
+    image: "Tangsi Belanda.jpg",
+    gallery: [
+    ],
+    mapQuery: "Benteng Hulu Siak"
+  },
+
+  /* MUSEUM */
+  {
+    id: "museum",
+    title: "Balai Kerapatan Tinggi",
+    type: "sejarah",
+    shortDesc: "Balai pertemuan adat Kesultanan Siak Sri Indrapura, tempat musyawarah resmi kerajaan.",
+    description:
+`Museum Budaya dan Koleksi Keraton Siak Sri Indrapura berasal dari bangunan Istana Asserayah Hasyimiah, yang merupakan istana resmi Kesultanan Siak Sri Indrapura. Istana ini dibangun pada masa pemerintahan Sultan Syarif Hasyim, salah satu sultan besar dalam sejarah Siak, sebagai pusat pemerintahan, tempat tinggal sultan, sekaligus simbol kebesaran kesultanan.
+
+Kesultanan Siak Sri Indrapura sendiri merupakan kerajaan Melayu yang berdiri pada abad ke-18 dan memiliki pengaruh besar di wilayah Riau dan sekitarnya. Istana Siak dibangun dengan memadukan unsur arsitektur Melayu, Eropa, dan Timur Tengah, mencerminkan keterbukaan Kesultanan Siak terhadap budaya luar tanpa meninggalkan jati diri Melayu.
+
+Setelah berakhirnya sistem pemerintahan kesultanan, terutama setelah masa Sultan Syarif Kasim II—sultan terakhir Siak—istana tidak lagi digunakan sebagai pusat kekuasaan. Untuk menjaga dan melestarikan peninggalan sejarah tersebut, bangunan istana kemudian dialihfungsikan menjadi museum.
+
+Sebagai museum, Istana Siak menyimpan berbagai koleksi bersejarah peninggalan kesultanan, seperti singgasana sultan, perabot istana, pakaian adat kebesaran, perlengkapan upacara kerajaan, alat musik, serta benda-benda antik yang menggambarkan kehidupan keraton pada masa lalu. Koleksi-koleksi ini menjadi bukti kejayaan dan perkembangan budaya Melayu Siak.
+
+Kini, Museum Budaya dan Koleksi Keraton Siak Sri Indrapura berfungsi sebagai pusat pelestarian sejarah dan budaya Melayu, sekaligus sebagai destinasi wisata sejarah dan edukasi. Keberadaan museum ini menjadi penghubung antara generasi masa kini dengan warisan sejarah Kesultanan Siak yang masih terjaga hingga sekarang.`,
+    image: "Balairung Sri.jpg",
+    gallery: [
+    ],
+    mapQuery: "Museum Siak Sri Indrapura"
+  },
+
+  /* TAMAN */
+  {
+    id: "taman",
+    title: "Taman Tengku Mahratu",
+    type: "modern",
+    shortDesc: "Ruang publik hijau untuk acara budaya & rekreasi.",
+    description:
+`Taman Tengku Maharatu adalah sebuah taman kota yang berada di Kabupaten Siak, Riau. Nama taman ini diambil dari sosok Tengku Maharatu, yaitu gelar yang diberikan kepada Tengku Syarifah Fadlun, permaisuri kedua Sultan Syarif Kasim II. Sultan Syarif Kasim II merupakan sultan terakhir Kesultanan Siak Sri Indrapura. Penamaan taman ini dilakukan sebagai bentuk penghormatan terhadap peran besar Tengku Maharatu dalam kegiatan sosial, pendidikan, dan budaya Melayu pada masa pemerintahannya.
+
+Sebagai seorang permaisuri, Tengku Maharatu dikenal memiliki sifat lembut, peduli, dan aktif dalam mendukung berbagai kegiatan di lingkungan istana. Ia terlibat dalam pengembangan pendidikan terutama bagi perempuan serta turut serta dalam kegiatan kemasyarakatan. Karena kontribusinya yang penting, namanya dianggap layak untuk diabadikan sebagai nama taman kota.
+
+Kesultanan Siak sendiri adalah salah satu kerajaan Melayu terbesar dan sangat berpengaruh di wilayah pesisir timur Sumatra. Pada masa Sultan Syarif Kasim II, kerajaan ini menjadi pusat budaya, pendidikan, dan kegiatan pemerintahan. Dengan menamai taman ini sebagai Taman Tengku Maharatu, pemerintah ingin menghubungkan masyarakat modern dengan sejarah kerajaan Melayu yang kuat di Siak.
+
+Taman Tengku Maharatu dibangun sebagai ruang hijau kota yang berfungsi untuk rekreasi, kegiatan keluarga, dan sebagai tempat masyarakat bersantai. Lokasinya yang berada di tepi Sungai Siak menjadikannya bagian dari program pengembangan kawasan waterfront. Tempat ini dirancang untuk membuat suasana kota lebih hidup, nyaman, dan memiliki nilai sejarah yang tinggi. Perpaduan antara rekreasi dan edukasi sejarah menjadi ciri khas utama taman ini.
+
+Di kawasan taman terdapat berbagai elemen yang mendukung kenyamanan pengunjung, seperti jalur pedestrian untuk berjalan santai, taman bunga dan pepohonan tropis yang memberikan suasana sejuk, tempat duduk dan area terbuka untuk bersantai, serta lokasinya yang dekat dengan kawasan istana Kesultanan Siak sehingga menambah nuansa sejarah di sekitarnya.
+
+Saat ini Taman Tengku Maharatu memiliki berbagai fungsi penting. Taman ini menjadi salah satu ikon wisata kota Siak yang sering dikunjungi warga lokal maupun wisatawan. Selain itu taman ini berperan sebagai ruang publik bagi keluarga, tempat olahraga sore, tempat berkumpulnya komunitas, serta lokasi penyelenggaraan berbagai acara budaya dan kegiatan masyarakat. Taman ini juga berfungsi sebagai media edukasi karena pengunjung dapat mengenal lebih jauh sejarah Siak dan tokoh-tokoh penting dari masa Kesultanan Melayu.
+
+Secara simbolis, Taman Tengku Maharatu mewakili penghormatan kepada permaisuri yang berjasa, pelestarian identitas budaya Melayu, dan pengingat akan perjuangan Sultan Syarif Kasim II yang berperan besar dalam mendukung kemerdekaan Indonesia. Dengan perpaduan antara sejarah, alam, dan ruang rekreasi, taman ini menjadi kebanggaan masyarakat Siak dan salah satu tempat publik terbaik di daerah tersebut.`,
+    image: "Taman Tengkuh Maharatu.jpg",
+    gallery: [
+    ],
+    mapQuery: "Taman Kota Siak"
+  },
+
+  /* MANGROVE */
+  {
+    id: "mangrove",
+    title: "Hutan Mangrove Mengkapan",
+    type: "alam",
+    shortDesc: "Ekowisata mangrove untuk konservasi pesisir dan observasi fauna.",
+    description:
+`Mangrove Mengkapan adalah kawasan hutan bakau yang berada di Desa Mengkapan, Kecamatan Sungai Apit, Kabupaten Siak Sri Indrapura, Riau. Kawasan ini sudah lama menjadi bagian dari ekosistem pesisir alami, namun mulai dikelola secara lebih serius oleh masyarakat sejak tahun 2004. Pengelolaan ini berkembang dan Mangrove Mengkapan mulai dikenal luas sebagai destinasi ekowisata sekitar tahun 2013.
+
+Hutan mangrove di Mengkapan berfungsi untuk melindungi garis pantai dari abrasi, meredam gelombang, menjaga kualitas air, serta menjadi habitat bagi berbagai satwa seperti ikan, kepiting, udang, burung, dan biota pesisir lainnya. Selain manfaat ekologis, kawasan ini juga berperan penting bagi masyarakat lokal sebagai sumber mata pencaharian, tempat edukasi, serta ruang wisata yang terus berkembang.
+
+Pengelolaan Mangrove Mengkapan dilakukan oleh masyarakat desa bersama kelompok konservasi lokal, dengan dukungan beberapa pihak seperti lembaga lingkungan dan perusahaan yang beroperasi di wilayah setempat. Dari kolaborasi ini, lahirlah berbagai fasilitas penunjang seperti jembatan kayu (boardwalk), spot foto, pusat edukasi mangrove, serta area untuk kegiatan penanaman bakau.
+
+Seiring tingginya minat wisatawan, kawasan ini kemudian dikenal sebagai Ekowisata Mangrove Mengkapan, yang menggabungkan keindahan alam, konservasi, dan rekreasi. Pengunjung dapat berjalan di sepanjang jalur kayu, mengikuti program penanaman mangrove, belajar tentang ekosistem bakau, hingga menikmati pemandangan pesisir yang tenang.
+
+Kini, Mangrove Mengkapan menjadi contoh sukses bagaimana masyarakat lokal mampu menjaga kelestarian lingkungan sekaligus mengembangkan potensi wisata alam yang berkelanjutan di Kabupaten Siak.`,
+    image: "Mangrove Mengkapan.jpg",
+    gallery: [
+    ],
+    mapQuery: "Hutan Mangrove Siak"
+  },
+
+  /* DANAU */
+  {
+    id: "danau",
+    title: "Danau Zamrud (Suaka Margasatwa Zamrud)",
+    type: "alam",
+    shortDesc: "Danau alami dan kawasan konservasi burung air.",
+    description:
+`Danau Zamrud adalah danau rawa gambut yang berada di Desa Dayun, Kecamatan Dayun, Kabupaten Siak Sri Indrapura, Riau. Danau ini sudah lama menjadi bagian dari kawasan hutan gambut alami yang sangat luas di pesisir timur Pulau Sumatra. Nama “Zamrud” diberikan oleh perusahaan minyak asing (Caltex) pada masa eksplorasi migas di daerah tersebut, karena danau ini terlihat seperti permata hijau dari kejauhan dengan air yang memantulkan warna hijau pepohonan di sekitarnya.
+
+Kawasan Danau Zamrud sebenarnya terdiri dari dua danau besar, yaitu Danau Pulau Besar dan Danau Bawah. Keduanya berada di wilayah gambut basah dengan air berwarna cokelat kehitaman, yang merupakan ciri khas ekosistem rawa gambut. Sebelum dikenal luas seperti sekarang, wilayah ini sudah ditetapkan sebagai Suaka Margasatwa Danau Pulau Besar dan Danau Bawah, dengan tujuan melindungi flora, fauna, dan ekosistem alaminya.
+
+Upaya untuk menjadikan kawasan ini sebagai taman nasional telah dimulai sejak sekitar tahun 2005. Pemerintah Kabupaten Siak mengusulkan peningkatan statusnya agar kawasan ini mendapat perlindungan yang lebih kuat dari kerusakan dan perambahan. Setelah melalui proses panjang lebih dari satu dekade, pada tanggal 4 Mei 2016 Danau Zamrud resmi ditetapkan sebagai Taman Nasional Zamrud berdasarkan Surat Keputusan Menteri Lingkungan Hidup dan Kehutanan.
+
+Penetapan taman nasional ini bertujuan untuk melindungi keanekaragaman hayati yang hidup di kawasan tersebut, termasuk berbagai jenis burung, ikan air gambut, tumbuhan rawa, hingga ekosistem gambut yang berfungsi penting dalam penyimpanan karbon dan pengendalian iklim. Danau Zamrud juga memiliki pulau-pulau kecil yang unik karena dapat berpindah posisi akibat perubahan arus dan musim, sehingga menambah keistimewaan kawasan ini.
+
+Hari ini, Danau Zamrud dikenal sebagai salah satu danau rawa gambut terbesar di dunia dan menjadi ikon alam Kabupaten Siak. Selain penting secara ekologis, kawasan ini juga dikembangkan sebagai destinasi wisata alam dan lokasi penelitian ilmiah untuk mempelajari ekosistem gambut Sumatra yang mulai langka.`,
+    image: "Danau Zamrud.jpg",
+    gallery: [
+    ],
+    mapQuery: "Danau Zamrud Siak"
+  },
+
+  /* SUNGAI */
+  {
+    id: "sungai",
+    title: "Wisata Sungai Siak Sri Indrapura",
+    type: "alam",
+    shortDesc: "Boat tour di Sungai Siak: sunset, kampung pesisir, dan kehidupan tradisional.",
+    description:
+`Sungai Siak merupakan salah satu sungai tertua dan terpenting di wilayah Riau. Asal mula nama Siak diyakini berasal dari keberadaan Kerajaan Siak Sri Indrapura, sebuah kesultanan besar yang berkuasa di kawasan itu sejak abad ke-18. Karena sungai ini menjadi jalur utama kehidupan kerajaan, masyarakat pada masa itu menyebut wilayah sepanjang alirannya sebagai “Siak,” hingga akhirnya sungai tersebut dikenal sebagai Sungai Siak.
+
+Pada masa awal terbentuknya Kerajaan Siak, sungai ini memegang peranan sangat penting. Sultan-sultan Siak menggunakan Sungai Siak sebagai pusat aktivitas pemerintahan, perdagangan, dan hubungan diplomatik. Kapal-kapal dagang dari Arab, India, Tiongkok, dan kerajaan Melayu lain keluar masuk melalui sungai ini untuk membawa rempah-rempah, hasil hutan, rotan, dan komoditas penting lainnya. Kedalaman Sungai Siak yang mencapai lebih dari 20 meter di beberapa bagian membuatnya menjadi salah satu sungai terdalam di Sumatra, sehingga dapat dilalui kapal-kapal besar bahkan pada masa itu.
+
+Ketika masa kolonial Belanda tiba, Sungai Siak semakin berkembang menjadi jalur ekonomi utama. Belanda memanfaatkan kedalaman dan panjang sungai ini untuk mengangkut hasil bumi seperti karet, kopra, dan timah dari pedalaman menuju pelabuhan besar. Pemerintahan kolonial juga mendirikan pos pengawasan dan fasilitas perdagangan di sepanjang sungai untuk mengontrol aliran komoditas dari wilayah Riau.
+
+Setelah Indonesia merdeka, Sungai Siak tetap menjadi jalur vital bagi transportasi dan aktivitas masyarakat. Perkampungan dan pusat ekonomi tumbuh di tepi sungai karena aksesnya yang memudahkan mobilitas antarwilayah. Pertumbuhan kota Pekanbaru juga tidak lepas dari peran Sungai Siak sebagai urat nadi transportasi sejak masa lampau.
+
+Kini, Sungai Siak berkembang menjadi salah satu ikon wisata dan sejarah di Provinsi Riau. Wisata susur sungai, Jembatan Siak yang megah, serta bangunan bersejarah di sepanjang alirannya menjadi bukti pentingnya sungai ini sejak masa kerajaan hingga masa modern. Upaya pelestarian terus dilakukan untuk menjaga ekosistem dan kualitas airnya, agar warisan sejarah yang panjang ini tetap hidup bagi generasi mendatang.`,
+    image: "sungai siak Sri Indrapura.jpg",
+    gallery: [
+    ],
+    mapQuery: "Sungai Siak"
+  },
+
+{
+    id: "telukMesjid",
+    title: "Jembatan Sultan Abdul Djalil Rachnadsyah",
+    type: "modern",
+    shortDesc: "Jembatan indah penghubung desa Teluk Mesjid dan spot foto favorit sore hari.",
+    description:
+`Jembatan Teluk Mesjid merupakan salah satu infrastruktur penting yang berada di Kecamatan Sabak Auh, Kabupaten Siak, Riau. Jembatan ini dibangun untuk menghubungkan wilayah Teluk Mesjid dan desa-desa sekitarnya yang sebelumnya sangat bergantung pada transportasi sungai. Sebelum jembatan ini berdiri, masyarakat harus menggunakan pompong untuk menyeberang, sehingga perjalanan menjadi lebih lama dan terkadang sulit saat cuaca buruk.
+
+Pembangunan jembatan ini merupakan bagian dari upaya pemerintah Kabupaten Siak untuk membuka akses wilayah pesisir dan mempercepat pemerataan pembangunan. Teluk Mesjid sendiri adalah kampung tua yang memiliki sejarah panjang dalam perkembangan masyarakat Melayu pesisir. Karena itu, dibutuhkan sarana penghubung darat agar aktivitas ekonomi, sosial, dan pendidikan dapat berkembang lebih baik.
+
+Nama “Jembatan Teluk Mesjid” diambil dari nama kampung yang menjadi titik utama jembatan tersebut. Selain itu, jembatan ini juga sering dikaitkan dengan tokoh penting wilayah tersebut, sehingga menjadi simbol keterhubungan antara sejarah lokal dan pembangunan modern. Pemberian nama ini dilakukan untuk tetap menjaga identitas sejarah Teluk Mesjid sebagai salah satu kawasan pesisir tertua di Siak.
+
+Setelah selesai dibangun dan resmi digunakan, jembatan ini membawa dampak besar bagi kehidupan masyarakat. Akses menuju pusat kecamatan, pasar, fasilitas kesehatan, dan sekolah menjadi lebih cepat. Perdagangan hasil laut dan pertanian meningkat karena proses distribusi lebih mudah. Jembatan ini juga mulai dikenal sebagai salah satu titik yang memiliki pemandangan indah, terutama saat sore hari, sehingga perlahan menjadi spot favorit warga untuk bersantai.
+
+Hingga kini, Jembatan Teluk Mesjid bukan hanya menjadi penghubung jalan, tetapi juga menjadi simbol perkembangan wilayah Sabak Auh. Kehadirannya menunjukkan bagaimana pembangunan modern dapat berjalan seiring dengan pelestarian sejarah dan identitas masyarakat pesisir Siak.`,
+    image: "Jembatan Teluk Mesjid.jpeg",
+    gallery: [
+    ],
+    mapQuery: "Jembatan Teluk Mesjid, Siak, Riau"
+},
+
+{
+    id: "nagaSakti",
+    title: "Danau Naga Sakti",
+    type: "alam",
+    shortDesc: "Danau alami dengan air jernih di tengah hutan dan terkenal dengan cerita rakyat tentang naga penjaga danau.",
+    description:
+`Danau Naga Sakti terletak di Kampung Dosan, Kecamatan Pusako, Kabupaten Siak Sri Indrapura, Provinsi Riau. Danau ini tidak hanya dikenal karena keindahan alamnya, tetapi juga karena cerita rakyat Melayu yang telah diwariskan secara turun-temurun oleh masyarakat setempat. Cerita inilah yang menjadi dasar penamaan Danau Naga Sakti dan memperkaya nilai budaya kawasan tersebut.
+
+Menurut kisah yang dipercaya masyarakat Kampung Dosan, pada zaman dahulu hiduplah sepasang suami istri yang lama mendambakan keturunan. Setelah sekian lama berdoa, sang istri akhirnya mengandung dan melahirkan anak kembar. Namun, kelahiran tersebut mengejutkan karena salah satu anak lahir sebagai manusia, sementara anak kembar lainnya terlahir dalam wujud seekor naga. Karena takut dan bingung, keluarga tersebut menyembunyikan keberadaan naga itu dari masyarakat.
+
+Seiring waktu, naga tersebut terus tumbuh dan semakin besar. Meskipun memiliki wujud yang berbeda, naga itu diyakini memiliki kekuatan sakti dan tidak pernah menyakiti keluarganya. Namun, keberadaannya mulai diketahui warga kampung. Masyarakat menjadi resah dan khawatir naga tersebut akan membahayakan keselamatan mereka. Demi keamanan kampung, diputuskan untuk mengusir makhluk itu dari permukiman.
+
+Naga tersebut kemudian pergi menuju hutan lebat di sekitar Kampung Dosan. Di sebuah kawasan yang masih alami, naga itu menetap dan diyakini menjaga wilayah tersebut. Lama-kelamaan, area tempat naga tinggal berubah menjadi sebuah danau alami yang luas dan dalam. Masyarakat percaya bahwa danau tersebut terbentuk akibat kekuatan sakti naga yang menetap di sana.
+
+Sejak saat itu, warga sering mengaitkan berbagai kejadian alam di sekitar danau dengan keberadaan naga tersebut. Ada yang mengaku melihat bayangan besar di permukaan air, pusaran air yang muncul tiba-tiba, atau suara gemuruh dari dalam danau. Karena diyakini sebagai tempat bersemayamnya naga sakti, danau tersebut kemudian dinamai Danau Naga Sakti.
+
+Bagi masyarakat setempat, Danau Naga Sakti dianggap sebagai tempat yang harus dihormati. Warga diajarkan untuk menjaga sikap ketika berada di sekitar danau, tidak berkata kasar, dan tidak merusak alam. Cerita ini menjadi pengingat akan pentingnya hidup selaras dengan alam dan menghormati kekuatan yang tidak terlihat.
+
+Hingga kini, Danau Naga Sakti dikenal sebagai destinasi wisata alam dan budaya di Kabupaten Siak. Selain menawarkan panorama yang tenang dan alami, danau ini juga menyimpan warisan cerita rakyat Melayu yang menjadi bagian dari identitas dan kearifan lokal masyarakat Kampung Dosan.`,
+    image: "Danau Naga Sakti.jpg",
+    gallery: [
+    ],
+    mapQuery: "Danau Naga Sakti, Siak, Riau"
+},
+
+{
+    id: "kolamHijau",
+    title: "Kolam Hijau",
+    type: "alam",
+    shortDesc: "Kolam bersejarah peninggalan kerajaan Siak Sri Indrapura, digunakan untuk membersihkan keris dan senjata pustaka.",
+    description:
+`Kota Siak yang juga disebut Kota Istana cukup terkenal dengan wisata budayanya. Salah satu situs bersejarah dari masa kerajaan Siak, yaitu kolam hijau yang letaknya di pinggir Sungai Siak.
+
+Kolam Hijau ini dulunya merupakan tempat pemandian keris, yang digunakan pada masa kerajaan Siak.
+
+
+Selain itu, kabarnya Kolam Hijau ini juga menjadi tempat pemandian Raja Kecik, salah satu pendiri Kerajaan Siak.
+
+Dinamakan Kolam Hijau, karena air yang menggenangi kolam tersebut berwarna Hijau. Hingga saat ini jika diperhatikan, airnya masih berwarna hijau, meski mungkin tidak sepekat pada masa kerajaan dulunya.
+
+Kolam Hijau merupakan salah satu situs sejarah penting. Di tempat inilah para prajurit Kerajaan Siak, saat mengasah perlengkapan perangnya. Kolam yang dibangun pada 1723 itu diyakini memiliki keramat.
+
+Saat Kerajaan Siak menghadapi pasukan Belanda yang ingin merebut wilayahnya, kolam ini menjadi tempat pencucian keris dan tombak para serdadu kerajaan.
+
+Kolam Hijau ini dipercaya memberi racun pada tiap-tiap senjata prajurit Siak, di antaranya tombak pedagang dan keris.
+
+Tak Pernah Kering
+Konon, saat musim kemarau panjang sekalipun, air kolam itu tidak pernah kering meski kawasan sekitarnya sudah kering kerontang. Bahkan, tak jarang kolam hijau tersebut dijadikan sebagai sumber air.
+
+Namun hal berbeda terjadi di masa sekarang. Danau Kolam Hijau kering kerontang bahkan tidak terdapat air sedikit pun.Tempat tersebut kini menjadi gersang dan terlihat tidak terawat.
+
+Menurut cerita orang dulu, selain digunakan sebagai tempat pencucian keris, juga sering dijadikan tempat ritual penarikan benda pusaka dan tempat pesugihan.
+
+Ada pula yang meyakini, kolam ini banyak 'ditunggui' beragam makhluk gaib. Salah satu nama jin yang paling tenar yang menjaganya adalah bernama Panglima Hitam.`,
+    image: "Kolam Hijau.jpg",
+    gallery: [
+    ],
+    mapQuery: "Kolam Hijau, Siak, Riau"
+},
+
+{
+    id: "tamanSungaiApit",
+    title: "Taman Sungai Apit",
+    type: "alam",
+    shortDesc: "Taman kota di tepi sungai dengan suasana santai dan ramah keluarga.",
+    description:
+`Taman Sungai Apit terletak di Kecamatan Sungai Apit, Kabupaten Siak, Provinsi Riau. Kawasan ini berada di tepi Sungai Apit yang sejak dahulu menjadi jalur utama transportasi dan aktivitas masyarakat pesisir. Sungai Apit sendiri merupakan sungai penting yang menghubungkan wilayah pedalaman dengan perairan pesisir, sehingga daerah ini berkembang sebagai permukiman dan pusat kegiatan ekonomi sejak masa lampau.
+
+Pada masa Kesultanan Siak Sri Indrapura, Sungai Apit berfungsi sebagai jalur perdagangan dan pergerakan masyarakat. Kapal-kapal kecil dan perahu tradisional sering melintasi sungai ini untuk membawa hasil hutan, hasil laut, dan kebutuhan pokok. Wilayah Sungai Apit dikenal sebagai kampung tua Melayu yang memiliki peran penting dalam jaringan perdagangan lokal.
+
+Taman Sungai Apit dibangun oleh pemerintah daerah sebagai bagian dari upaya penataan kawasan tepi sungai dan penyediaan ruang terbuka hijau bagi masyarakat. Sebelum ditata menjadi taman, kawasan ini merupakan area terbuka di sepanjang sungai yang digunakan warga untuk aktivitas sehari-hari. Melalui pembangunan taman, kawasan tersebut dikembangkan menjadi ruang publik yang lebih tertata, nyaman, dan aman.
+
+Pembangunan Taman Sungai Apit juga bertujuan untuk menghidupkan kembali fungsi sungai sebagai pusat aktivitas sosial masyarakat. Taman ini dilengkapi dengan jalur pedestrian, tempat duduk, area terbuka, dan fasilitas pendukung lainnya yang dapat digunakan untuk bersantai, berolahraga ringan, serta kegiatan masyarakat dan acara lokal.
+
+Saat ini, Taman Sungai Apit menjadi salah satu ruang publik favorit warga Kecamatan Sungai Apit. Selain sebagai tempat rekreasi, taman ini juga berperan sebagai simbol penataan kota berbasis lingkungan dan pelestarian identitas masyarakat pesisir Siak. Keberadaan taman ini memperkuat hubungan antara masyarakat dan sungai yang sejak dahulu menjadi bagian penting dalam kehidupan mereka.`,
+    image: "Taman Sungai Apit.jpg",
+    gallery: [
+	],
+    mapQuery: "Taman Sungai Apit, Siak, Riau"
+},
+
+{
+    id: "kelentengSiak",
+    title: "Kelenteng Hock Siu Kiong",
+    type: "sejarah",
+    shortDesc: "Kelenteng bersejarah peninggalan komunitas Tionghoa di Siak Sri Indrapura.",
+    description:
+`Kelenteng Hock Siu Kiong terletak di Kota Siak Sri Indrapura, Kabupaten Siak, Provinsi Riau. Kelenteng ini merupakan salah satu bangunan ibadah tertua bagi masyarakat Tionghoa di Siak dan menjadi saksi keberadaan komunitas Tionghoa yang telah lama menetap dan berinteraksi dengan masyarakat Melayu setempat.
+
+Keberadaan kelenteng ini tidak terlepas dari sejarah perdagangan di Kesultanan Siak Sri Indrapura. Pada masa lalu, Siak berkembang sebagai pusat perdagangan yang strategis di jalur Sungai Siak. Para pedagang Tionghoa datang dan menetap di wilayah ini, berperan aktif dalam kegiatan ekonomi seperti perdagangan hasil bumi, hasil hutan, dan kebutuhan pokok masyarakat.
+
+Kelenteng Hock Siu Kiong dibangun sebagai tempat ibadah, pusat kegiatan keagamaan, sekaligus tempat berkumpulnya masyarakat Tionghoa. Selain fungsi religius, kelenteng ini juga menjadi simbol akulturasi budaya antara etnis Tionghoa dan Melayu yang terjalin harmonis di Siak.
+
+Arsitektur kelenteng ini menampilkan ciri khas bangunan Tionghoa dengan ornamen naga, ukiran kayu, serta warna merah dan emas yang melambangkan keberuntungan dan kemakmuran. Meskipun telah mengalami perbaikan dan pemeliharaan, kelenteng ini tetap mempertahankan bentuk dan nilai sejarah aslinya.
+
+Hingga saat ini, Kelenteng Hock Siu Kiong masih aktif digunakan untuk kegiatan ibadah dan perayaan hari besar keagamaan seperti Imlek dan Cap Go Meh. Kelenteng ini juga menjadi salah satu objek wisata religi dan sejarah di Siak Sri Indrapura yang mencerminkan keberagaman budaya serta toleransi antarumat beragama di daerah tersebut.`,
+    image:"Kelenteng.jpg",
+    gallery: [
+    ],
+    mapQuery: "Kelenteng Hock Siu Kiong, Siak Sri Indrapura, Riau"
+},
+
+{
+    id: "masjidIslamicCenterSiak",
+    title: "Sultan Syarif Hasyim Mosque",
+    type: "religi",
+    shortDesc: "Masjid megah berkonsep Islamic Center sebagai pusat kegiatan keislaman dan pendidikan di Siak.",
+    description:
+`Masjid Islamic Center Siak terletak di Kota Siak Sri Indrapura, Kabupaten Siak, Provinsi Riau. Masjid ini dibangun sebagai pusat kegiatan keagamaan, pendidikan, dan sosial masyarakat Muslim di Kabupaten Siak, sekaligus menjadi salah satu ikon religi modern daerah tersebut.
+
+Pembangunan Masjid Islamic Center Siak bertujuan untuk menyediakan fasilitas yang tidak hanya berfungsi sebagai tempat ibadah, tetapi juga sebagai pusat pembinaan umat. Kawasan Islamic Center dirancang sebagai kompleks terpadu yang mendukung kegiatan dakwah, kajian keislaman, pendidikan, serta aktivitas sosial kemasyarakatan.
+
+Arsitektur Masjid Islamic Center Siak menampilkan gaya Islam modern yang dipadukan dengan unsur Melayu. Bangunan masjid memiliki kubah besar, menara yang menjulang, serta tata ruang yang luas dan terbuka. Ornamen kaligrafi dan pola geometris Islam memperkuat nuansa religius dan estetika bangunan.
+
+Selain digunakan untuk salat lima waktu dan salat Jumat, masjid ini juga menjadi lokasi pelaksanaan peringatan hari besar Islam, kegiatan pengajian, seminar keagamaan, serta program pendidikan Islam. Area di sekitar masjid dilengkapi dengan fasilitas pendukung seperti aula, ruang belajar, dan area parkir yang memadai.
+
+Hingga saat ini, Masjid Islamic Center Siak menjadi pusat aktivitas keislaman yang penting bagi masyarakat Siak. Keberadaannya mencerminkan komitmen pemerintah daerah dan masyarakat dalam mengembangkan kehidupan beragama yang harmonis, edukatif, dan berkelanjutan.`,
+    image: "mesjid islamic center siak.jpg",
+    gallery: [
+    ],
+    mapQuery: "Sultan Syarif Hasyim Mosque, Siak Sri Indrapura, Riau"
+},
+
+{
+    id: "jembatanKacaSiak",
+    title: "Jembatan Kaca Siak",
+    type: "wisata",
+    shortDesc: "Jembatan kaca modern dengan pemandangan Sungai Siak sebagai daya tarik wisata baru.",
+    description:
+`Jembatan Kaca Siak terletak di kawasan Kota Siak Sri Indrapura, Kabupaten Siak, Provinsi Riau. Jembatan ini dibangun sebagai salah satu destinasi wisata modern yang memanfaatkan keindahan Sungai Siak dan kawasan sekitarnya sebagai daya tarik utama.
+
+Pembangunan Jembatan Kaca Siak merupakan bagian dari upaya pemerintah daerah dalam mengembangkan sektor pariwisata serta mempercantik kawasan tepian Sungai Siak. Kehadiran jembatan ini menambah variasi objek wisata di Siak yang sebelumnya lebih dikenal dengan wisata sejarah dan budaya Kesultanan Siak Sri Indrapura.
+
+Jembatan ini dirancang dengan lantai dan elemen kaca yang kuat dan aman, sehingga pengunjung dapat melihat langsung aliran Sungai Siak dari atas jembatan. Sensasi berjalan di atas kaca menjadi pengalaman unik yang menarik minat wisatawan, khususnya generasi muda dan pengunjung yang gemar berfoto.
+
+Selain berfungsi sebagai wahana wisata, Jembatan Kaca Siak juga menjadi ruang publik yang mendukung aktivitas rekreasi masyarakat. Area di sekitar jembatan sering dimanfaatkan untuk bersantai, berfoto, dan menikmati pemandangan sungai, terutama pada sore hari.
+
+Saat ini, Jembatan Kaca Siak menjadi salah satu ikon wisata baru di Siak Sri Indrapura. Keberadaannya menunjukkan perpaduan antara konsep wisata modern dengan keindahan alam sungai, sekaligus mendukung pengembangan pariwisata daerah secara berkelanjutan.`,
+    image: "Jembatan Kaca Siak.jpg",
+    gallery: [
+    ],
+    mapQuery: "Jembatan Kaca Siak, Siak Sri Indrapura, Riau"
+},
+
+{
+    id: "wisataDayun",
+    title: "Embung  Terpadu",
+    type: "alam",
+    shortDesc: "Kawasan wisata alam di Kecamatan Dayun dengan suasana hijau dan asri.",
+    description:
+`Wisata Dayun terletak di Kecamatan Dayun, Kabupaten Siak, Provinsi Riau. Kawasan ini dikenal sebagai destinasi wisata alam yang menawarkan suasana tenang, hijau, dan jauh dari hiruk pikuk perkotaan, sehingga cocok untuk rekreasi keluarga dan kegiatan luar ruang.
+
+Wilayah Dayun memiliki kondisi alam yang masih relatif alami dengan pepohonan, area terbuka, dan lingkungan pedesaan yang khas. Sejak dahulu, kawasan ini dimanfaatkan masyarakat sekitar sebagai tempat beraktivitas di alam, seperti bersantai, berkumpul, dan menikmati udara segar.
+
+Pengembangan Wisata Dayun dilakukan oleh pemerintah daerah dan masyarakat setempat sebagai upaya untuk memanfaatkan potensi alam lokal sekaligus meningkatkan perekonomian masyarakat. Kawasan wisata ini mulai ditata dengan menyediakan fasilitas sederhana seperti area duduk, spot foto, dan jalur pejalan kaki agar pengunjung dapat menikmati keindahan alam dengan lebih nyaman.
+
+Selain sebagai tempat rekreasi, Wisata Dayun juga sering digunakan untuk kegiatan masyarakat, acara lokal, dan aktivitas edukasi berbasis lingkungan. Keasrian alam yang masih terjaga menjadi daya tarik utama bagi wisatawan yang ingin merasakan suasana alami dan santai.
+
+Saat ini, Wisata Dayun menjadi salah satu alternatif destinasi wisata alam di Kabupaten Siak. Keberadaannya mendukung pengembangan pariwisata berbasis alam dan masyarakat, serta mendorong pelestarian lingkungan di wilayah Dayun.`,
+    image: "wisata dayun.jpg",
+    gallery: [
+    ],
+    mapQuery: "Embung Terpadu Dayun, Kecamatan Dayun, Kabupaten Siak, Riau"
+},
+
+{
+    id: "tamanTengkuAgung",
+    title: "Taman Tengku Agung Sultanah Latifah",
+    type: "wisata",
+    shortDesc: "Taman kota di kawasan Jembatan Tengku Agung Sultanah Latifah dengan pemandangan Sungai Siak.",
+    description:
+`Taman Tengku Agung Sultanah Latifah terletak di kawasan sekitar Jembatan Tengku Agung Sultanah Latifah, Kota Siak Sri Indrapura, Kabupaten Siak, Provinsi Riau. Taman ini dibangun sebagai ruang terbuka hijau dan area rekreasi bagi masyarakat sekaligus untuk mempercantik kawasan jembatan yang menjadi ikon Kota Siak.
+
+Jembatan Tengku Agung Sultanah Latifah merupakan jembatan utama yang menghubungkan wilayah Kota Siak dengan daerah seberang Sungai Siak. Penataan kawasan di sekitar jembatan, termasuk pembangunan taman, bertujuan untuk menciptakan lingkungan kota yang lebih tertata, nyaman, dan ramah bagi masyarakat.
+
+Taman ini dilengkapi dengan jalur pedestrian, area duduk, ruang terbuka, serta spot foto dengan latar jembatan dan Sungai Siak. Suasana taman yang terbuka menjadikannya tempat favorit warga untuk bersantai, berolahraga ringan, dan menikmati pemandangan sungai, terutama pada sore dan malam hari.
+
+Selain sebagai tempat rekreasi, Taman Tengku Agung Sultanah Latifah juga sering dimanfaatkan untuk kegiatan masyarakat dan acara informal. Keberadaan taman ini mendukung fungsi kawasan jembatan tidak hanya sebagai sarana transportasi, tetapi juga sebagai ruang publik dan daya tarik wisata kota.
+
+Saat ini, Taman Tengku Agung Sultanah Latifah menjadi salah satu taman kota yang memperkuat identitas Siak sebagai kota wisata sungai dan kota yang ramah terhadap ruang terbuka hijau.`,
+    image: "taman tengku agung.jpg",
+    gallery: [
+    ],
+    mapQuery: "Taman Tengku Agung, Siak Sri Indrapura, Riau"
+},
+
+{
+    id: "kolamTerataiSiak",
+    title: "Kolam Teratai Siak",
+    type: "alam",
+    shortDesc: "Kolam hias dengan bunga teratai sebagai spot wisata dan ruang terbuka hijau di Siak.",
+    description:
+`Kolam Teratai Siak terletak di kawasan Kota Siak Sri Indrapura, Kabupaten Siak, Provinsi Riau. Kolam ini dikenal sebagai salah satu ruang terbuka hijau yang menampilkan keindahan bunga teratai dan suasana yang tenang di tengah kota.
+
+Kolam teratai ini dibangun sebagai bagian dari penataan lingkungan perkotaan dan pengembangan ruang publik. Keberadaan bunga teratai yang tumbuh di permukaan kolam memberikan nilai estetika sekaligus menciptakan suasana alami yang menyegarkan bagi pengunjung.
+
+Kolam Teratai Siak sering menjadi tempat warga untuk bersantai, berjalan santai, dan berfoto, terutama saat bunga teratai sedang bermekaran. Area di sekitar kolam juga dimanfaatkan sebagai tempat rekreasi ringan dan ruang interaksi sosial masyarakat.
+
+Selain fungsi estetika, kolam teratai ini juga berperan dalam menjaga keseimbangan lingkungan, membantu pengelolaan air, serta memperindah kawasan sekitarnya. Keberadaannya mendukung konsep kota yang ramah lingkungan dan berkelanjutan.
+
+Saat ini, Kolam Teratai Siak menjadi salah satu spot wisata kota yang menarik bagi masyarakat lokal maupun wisatawan. Kolam ini melengkapi deretan destinasi wisata di Siak yang menggabungkan keindahan alam, kenyamanan ruang publik, dan nilai lingkungan.`,
+    image: "kolam teratai.jpg",
+    gallery: [
+    ],
+    mapQuery: "Kolam ikan dan ruang terbuka, Siak Sri Indrapura, Riau"
+},
+
+  /* Catatan: jika kamu tahu nama tempat lain yang belum ada, beri tahu supaya aku tambahkan. */
+];
+
+/* ===== RENDER LIST & GALERI ===== */
+const container = document.getElementById('destinasi');
+const galleryEl = document.getElementById('gallery');
+
+function createCard(item){
+  const el = document.createElement('article');
+  el.className = 'card';
+  el.dataset.id = item.id;
+  el.dataset.type = item.type;
+  el.innerHTML = `
+    <img loading="lazy" src="${item.image}" alt="${escapeHtml(item.title)}">
+    <div class="card-body">
+      <h3>${escapeHtml(item.title)}</h3>
+      <p>${escapeHtml(item.shortDesc)}</p>
+      <div class="meta">Tipe: ${item.type}</div>
+      <div class="actions">
+        <button class="btn" onclick="openModal('${item.id}')">Detail</button>
+        <button class="btn" onclick="scrollToGallery('${item.id}')">Galeri</button>
+      </div>
+    </div>
+  `;
+  return el;
+}
+
+function renderList(list){
+  container.innerHTML = '';
+  if(list.length === 0){
+    container.innerHTML = '<div style="padding:20px; color:var(--muted)">Tidak ada destinasi sesuai pencarian.</div>';
+    return;
+  }
+  list.forEach(item => container.appendChild(createCard(item)));
+}
+
+function renderGallery(){
+  galleryEl.innerHTML = '';
+  let imgs = [];
+  data.forEach(d => {
+    imgs.push(d.image);
+    (d.gallery || []).forEach(g => imgs.push(g));
+  });
+  imgs = [...new Set(imgs)].slice(0, 36);
+  imgs.forEach(src=>{
+    const i = document.createElement('img');
+    i.src = src;
+    i.alt = "Galeri Siak";
+    i.loading = "lazy";
+    galleryEl.appendChild(i);
+  });
+}
+
+/* ===== Modal behaviour & improved scrollable peta ===== */
+const modal = document.getElementById('modal');
+const closeModalBtn = document.getElementById('closeModal');
+closeModalBtn.addEventListener('click', closeModal);
+
+function openModal(id){
+  const item = data.find(d=>d.id===id);
+  if(!item) return;
+  document.getElementById('modalTitle').innerText = item.title;
+  document.getElementById('modalImage').src = item.image;
+  document.getElementById('modalName').innerText = item.title;
+  document.getElementById('modalShort').innerText = item.shortDesc;
+  document.getElementById('modalDesc').innerText = item.description;
+
+  // peta: pakai iframe Google Maps query, diletakkan di dalam container yang bisa discroll dan zoom native
+  const mapWrap = document.getElementById('modalMapWrap');
+  mapWrap.innerHTML = `<iframe src="https://www.google.com/maps?q=${encodeURIComponent(item.mapQuery)}&output=embed" allowfullscreen loading="lazy"></iframe>`;
+
+  // galeri kecil
+  const g = document.getElementById('modalGallery');
+  g.innerHTML = '';
+  (item.gallery || []).slice(0,9).forEach(src=>{
+    const img = document.createElement('img');
+    img.src = src;
+    img.style.width = '100%';
+    img.style.borderRadius = '6px';
+    const wrapper = document.createElement('div');
+    wrapper.style.padding = '2px';
+    wrapper.appendChild(img);
+    g.appendChild(wrapper);
+  });
+
+  modal.style.display = 'flex';
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(){
+  modal.style.display = 'none';
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  // kosongkan iframe supaya berhenti load/pemakaian resource
+  document.getElementById('modalMapWrap').innerHTML = '';
+}
+
+/* ===== Search & Filter ===== */
+const qInput = document.getElementById('q');
+const filterType = document.getElementById('filterType');
+document.getElementById('clearBtn').addEventListener('click', ()=>{
+  qInput.value=''; filterType.value=''; applyFilters();
+});
+document.getElementById('showAllBtn').addEventListener('click', ()=>{ qInput.value=''; filterType.value=''; renderList(data); });
+
+qInput.addEventListener('input', applyFilters);
+filterType.addEventListener('change', applyFilters);
+
+function applyFilters(){
+  const q = qInput.value.trim().toLowerCase();
+  const type = filterType.value;
+  const filtered = data.filter(d=>{
+    const inType = !type || d.type === type;
+    if(!q) return inType;
+    const full = `${d.title} ${d.shortDesc} ${d.description}`.toLowerCase();
+    return inType && full.includes(q);
+  });
+  renderList(filtered);
+}
+
+/* ===== helpers ===== */
+function escapeHtml(s){ return String(s).replace(/[&<>"]/g, c=> ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])) }
+function scrollToGallery(id){ window.scrollTo({top: document.getElementById('galeri').offsetTop - 60, behavior:'smooth'}); }
+
+/* ===== mobile nav toggler ===== */
+document.getElementById('btnHamb').addEventListener('click', ()=>{
+  const nav = document.getElementById('navLinks');
+  if(nav.style.display==='flex') nav.style.display='';
+  else nav.style.display='flex';
+});
+
+/* ===== Render awal ===== */
+renderList(data);
+renderGallery();
+
+/* ===== CLOSE modal on ESC or outside click ===== */
+window.addEventListener('keydown', e=>{ if(e.key === 'Escape') closeModal(); });
+modal.addEventListener('click', e=>{ if(e.target === modal) closeModal(); });
+
+/* ===== DAFTAR SULTAN (1-12) =====
+   Ringkasan singkat tiap Sultan. Untuk referensi akademik, nanti aku tambahkan kutipan & sumber.
+*/
+const sultans = [
+  {no:1, name:"Sultan Abdul Jalil Rahmat Syah", period:"(awal pembentukaan 1723-1746)", bio:"Pendiri Kesultanan Siak. Mendirikan pusat kerajaan di Buatan dan memperkuat dasar politik, ekonomi, serta struktur awal pemerintahan."},
+  {no:2, name:"Sultan Muhammad Abdul Jalil Jalaludin Syah ", period:"(1746-1760)", bio:"Meneruskan pemerintahan setelah pendiri. Memperkuat struktur kerajaan dan hubungan dagang, terutama perdagangan di wilayah siak."},
+  {no:3, name:"Sultan Ismail Abdul Jalil Jalaludin Syah", period:"(1760-1761)", bio:"Pemerintahannya singkat dan berada pada masa perebutan kekuasaa. Ia dikenal berperan dalam menjaga keseimbangan pemerintahan saat terjadi konflik internal."},
+  {no:4, name:"Sultan Abdul Jalil Alamuddin Syah", period:"(1766-1780)", bio:"Mempertahankan stabilitas kerajaan dan memperluas pengaruh Siak di daerah pesisir timur sumatra."},
+  {no:5, name:"Sultan Muhammad Ali Abdul Jalil MuazzamSyah", period:"(1765-1779 / 1780-1782)", bio:"Fokus pada penataan dan penguatan administrasi kerajaan serta menjalin hubungan diplomatik dengan kerajaan-kerajaan Melayu lainnya."},
+  {no:6, name:"Sultan Yahya Abdul Jalil Muzaffar Syah", period:"(1781-1784 / 1781-1791)", bio:"Masa pemerintahannya ditandai gejolak politik internal, namun kerajaan tetap bertahan sebagai kekuatan penting di wilayah pesisir Sumatra."},
+  {no:7, name:"Sultan Sayyid Ali Abdul Jalil Syaifuddin", period:"(1784-1811)", bio:"Salah satu sultan paling berpengaruh. Di bawah pemerintahannya, Siak mencapai puncak kekuasaan dan pengaruh wilayah yang sangat luas."},
+  {no:8, name:"Sultan Sayyid Ibrahim Abdul Jalil Khaliluddin", period:"(1811-1827)", bio:"Memimpin kerajaan pada masa tekanan politik dari Inggris dan Belanda, serta mempertahankan otoritas kesultanan Siak."},
+  {no:9, name:"Sultan Sayyid Ismail Abdul Jalil Saifuddin", period:"(1827-1864)", bio:"Memindahkan pusat kerajaan ke Siak Sri Indrapura dan melalui menata kembali sistem pemerintahan dalam masa penaruh kolonial."},
+  {no:10, name:"Sultan Syarif Kasim I Abdul Jalil Saifuddin", period:"(1864-1889)", bio:"Memimpin pada masa stabilitas kerajaan. Hubungan diplomatik dengan Belanda semakin intens, namun pemerintahan tetap kuat."},
+  {no:11, name:"Sultan Syarif Hasyim Abdul Jalil Sifuddin", period:"(1889-1908)", bio:"Pada masa inilah istana megah Kerajaan Siak dibangun. Pemerintahannya menandai awal modemisasi di Siak."},
+  {no:12, name:"Sultan Syarif Kasim II Abdul Jalil Sifuddin", period:"(1908-1946)", bio:"Sultan terakhir Siak. Mendukung penuh kemerdekaan Indonesia dan menyerahkan kedaulatan Kesultanan Siak kepada Republik Indonesia."}
+];
+
+const sList = document.getElementById('sultansList');
+sList.innerHTML = '';
+sultans.forEach(s=>{
+  const div = document.createElement('div');
+  div.className = 'sultanCard';
+  div.innerHTML = `<strong>${s.no}. ${s.name}</strong><div style="color:var(--muted); font-size:0.95rem">${s.period}</div><div style="margin-top:6px">${s.bio}</div>`;
+  sList.appendChild(div);
+});
+
+</script>
+</body>
+</html>
